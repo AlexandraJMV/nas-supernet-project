@@ -1,0 +1,25 @@
+# --- Entornos Virtuales y Build ---
+.venv/
+.dist/
+env/
+venv/
+
+# --- Python Cache (Archivos temporales) ---
+__pycache__/
+*.py[cod]
+
+# --- Datos (Raw Data) ---
+# Ignoramos las carpetas de datasets que mencionaste
+data/cifar-10-batches-py/
+data/cifar10/
+data/EuroSAT/
+
+# --- Archivos Pesados / Modelos Entrenados ---
+# Git tiene límite de tamaño, no subas los .pth o checkpoints
+*.pth
+*.ckpt
+supernet_checkpoint.pth
+
+# --- Archivos de sistema ---
+.DS_Store
+Thumbs.db
